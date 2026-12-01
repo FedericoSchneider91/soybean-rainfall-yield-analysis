@@ -37,7 +37,9 @@ The strongest and most robust finding is the negative association between full-c
 
 ## Automated climate data acquisition
 
-Developed a Python pipeline using the NASA POWER REST API and municipality centroid coordinates to retrieve daily corrected precipitation (PRECTOTCORR) for 135 municipalities across two download windows: 1981–2009 and 2010–2020. The pipeline validates date coverage and rainfall values, checks existing CSV files before downloading again, handles failed requests with retry logic, and records download outcomes and request URLs in logs. Validated data are exported to CSV for subsequent consolidation and SQLite integration.
+Developed a Python pipeline using the NASA POWER REST API and municipality centroid coordinates to retrieve daily corrected precipitation (PRECTOTCORR) for 135 municipalities across two download windows: 1981–2009 and 2010–2020.
+
+The pipeline validates date coverage and rainfall values, checks existing CSV files before downloading again, handles failed requests with retry logic, and records download outcomes and request URLs in logs. Validated data are exported to CSV for subsequent consolidation and SQLite integration.
 
 Key acquisition scripts:
 
@@ -70,18 +72,54 @@ Agricultural production, harvested area and planted area come from [SAGyP Estima
 
 ## Power BI report
 
-**Report:** [Rainfall and Soybean Yield — Power BI Desktop file](Power%20BI/Reports/Rainfall_and_Soybean_Yield_Buenos_Aires.pbix)
+**Interactive report:** [Download the Power BI Desktop file (.pbix)](Power%20BI/Reports/Rainfall_and_Soybean_Yield_Buenos_Aires.pbix)
 
-The report contains six pages:
+The report contains six analytical pages covering agricultural trends, regional differences, rainfall quantity, rainfall distribution and statistical robustness.
 
-1. Executive Summary
-2. Agricultural and Rainfall Trends
-3. Geographical and Regional Differences
-4. Rainfall Deficit and Yield
-5. Rainfall Distribution and Yield
-6. Statistical Evidence and Robustness
+### 01 | Executive Summary
 
-Municipality, region and campaign filters support exploration. Saved regression estimates are not dynamically refitted by slicers.
+An overview of the research objective, analytical scope, principal findings and regional differences.
+
+![Executive Summary](Power%20BI/Assets/01_Executive_Summary.png)
+
+<details>
+<summary><b>Explore the remaining five dashboard pages</b></summary>
+
+### 02 | Agricultural and Rainfall Trends
+
+Historical soybean production, actual and expected yields, planted and harvested areas, and rainfall anomalies across ten agricultural campaigns.
+
+![Agricultural and Rainfall Trends](Power%20BI/Assets/02_Agricultural_and_Rainfall_Trends.png)
+
+### 03 | Geographical and Regional Differences
+
+Municipality-level spatial patterns and regional differences in rainfall–yield associations, including regression estimates and 95% confidence intervals.
+
+![Geographical and Regional Differences](Power%20BI/Assets/03_Geographical_and_Regional_Differences.png)
+
+### 04 | Rainfall Deficit and Yield
+
+Relationships between full-cycle and critical-period rainfall deficits and soybean yield performance.
+
+![Rainfall Deficit and Yield](Power%20BI/Assets/04_Rainfall_Deficit_and_Yield.png)
+
+### 05 | Rainfall Distribution and Yield
+
+Analysis of rainfall concentration and consecutive dry days, including fixed-effects regression estimates.
+
+![Rainfall Distribution and Yield](Power%20BI/Assets/05_Rainfall_Distribution_and_Yield.png)
+
+### 06 | Statistical Evidence and Robustness
+
+Research hypothesis evaluation, statistical robustness classification, sensitivity analysis and study limitations.
+
+![Statistical Evidence and Robustness](Power%20BI/Assets/06_Statistical_Evidence_and_Robustness.png)
+
+</details>
+
+Municipality, region and campaign filters support interactive exploration in Power BI Desktop. Saved regression estimates are not dynamically refitted by slicers.
+
+The images above are static previews. To explore the interactive report, download the `.pbix` file and follow the Power BI setup instructions in the Reproduction section.
 
 ## Project structure
 
@@ -91,11 +129,12 @@ soybean-rainfall-yield-analysis/
 ├── Data/              Agricultural source data
 ├── docs/              Research and technical documentation
 ├── Power BI/
-│   ├── Assets/        Report assets
+│   ├── Assets/        Dashboard previews and report assets
 │   ├── Data/          Analytical CSV exports
 │   └── Reports/       Final Power BI report
 ├── Python/            Data preparation, statistical models and outputs
 ├── SQL Queries/       SQLite transformations and quality controls
+├── .gitattributes
 ├── .gitignore
 ├── README.md
 └── requirements.txt
@@ -118,7 +157,9 @@ From the repository root, install the Python dependencies:
 python -m pip install -r requirements.txt
 ```
 
-Prepare the required agricultural, coordinate, climate and calendar inputs as described in the technical documentation. Run the relevant Python acquisition and preparation scripts, execute the numbered SQLite transformations in dependency order, and run the final QC scripts. Then run the statistical analysis scripts and prepare the analytical CSV exports for Power BI.
+Prepare the required agricultural, coordinate, climate and calendar inputs as described in the technical documentation.
+
+Run the relevant Python acquisition and preparation scripts, execute the numbered SQLite transformations in dependency order, and run the final QC scripts. Then run the statistical analysis scripts and prepare the analytical CSV exports for Power BI.
 
 Some scripts may require local path configuration. A clean-environment end-to-end rerun has not yet been verified.
 
@@ -131,12 +172,23 @@ Some scripts may require local path configuration. A clean-environment end-to-en
 5. Select **Close & Apply**, then **Refresh** in Power BI Desktop.
 6. Confirm that the refresh completes without errors and that the Executive Summary displays 878 observations, 96 municipalities, five regions and ten campaigns. Save the report locally.
 
-The report was tested in a separate local folder by changing the parameter, refreshing, temporarily removing the source folder to confirm missing-source detection, and restoring it to confirm refresh recovery. This validates local report portability, not a complete independent reproduction of the analytical pipeline.
+The report was tested in a separate local folder by changing the parameter, refreshing, temporarily removing the source folder to confirm missing-source detection, and restoring it to confirm refresh recovery.
+
+This validates local report portability, not a complete independent reproduction of the analytical pipeline.
 
 ## Limitations
 
-Municipality-level aggregation, rounded agricultural yields, centroid-based precipitation, representative crop calendars, omitted temperature, evapotranspiration, soil moisture and management variables, and the short unbalanced panel constrain interpretation. Rainfall deficit is not equivalent to soil-water deficit. Some source provenance and calendar verification remain outstanding; see the Source Register.
+Municipality-level aggregation, rounded agricultural yields, centroid-based precipitation, representative crop calendars, omitted temperature, evapotranspiration, soil moisture and management variables, and the short unbalanced panel constrain interpretation.
+
+Rainfall deficit is not equivalent to soil-water deficit.
+
+Some source provenance and calendar verification remain outstanding; see the Source Register.
 
 ## Skills demonstrated
 
-REST API integration, automated data acquisition, download validation and logging, relational data modeling, SQL joins and window functions, data cleaning, feature engineering, exploratory data analysis, regression modeling, statistical validation, dashboard development, data storytelling and technical documentation.
+- **Data acquisition and automation:** REST API integration, automated data acquisition, download validation, retry logic and logging.
+- **SQL and databases:** relational data modeling, joins, window functions, data transformation and quality controls.
+- **Python:** data cleaning, feature engineering, exploratory data analysis and statistical modeling.
+- **Statistics:** correlation analysis, multiple regression, nonlinear specifications, fixed-effects models and robustness testing.
+- **Business intelligence:** Power BI, Power Query, interactive dashboards, geographical visualization and data storytelling.
+- **Documentation:** research design, methodology, source traceability, data dictionaries and reproduction instructions.
