@@ -125,17 +125,19 @@ The images above are static previews. To explore the interactive report, downloa
 
 ```text
 soybean-rainfall-yield-analysis/
-├── Coordenadas/       Municipality coordinates and map boundaries
-├── Data/              Agricultural source data
-├── docs/              Research and technical documentation
+├── Coordenadas.zip     Municipality coordinates and map boundaries
+├── Data/               Agricultural source data
+├── docs/               Research and technical documentation
 ├── Power BI/
-│   ├── Assets/        Dashboard previews and report assets
-│   ├── Data/          Analytical CSV exports
-│   └── Reports/       Final Power BI report
-├── Python/            Data preparation, statistical models and outputs
-├── SQL Queries/       SQLite transformations and quality controls
+│   ├── Assets/         Dashboard previews and report assets
+│   ├── Data/           Analytical CSV exports
+│   └── Reports/        Final Power BI report
+├── Python/             Data preparation, statistical models and outputs
+├── SQL Queries/        SQLite transformations and quality controls
 ├── .gitattributes
 ├── .gitignore
+├── DATA_LICENSES.md
+├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
@@ -182,7 +184,7 @@ Municipality-level aggregation, rounded agricultural yields, centroid-based prec
 
 Rainfall deficit is not equivalent to soil-water deficit.
 
-Some source provenance and calendar verification remain outstanding; see the Source Register.
+Source provenance, approved agricultural calendar references, manual regional validation and historical dataset version limitations are documented in the [Source Register](docs/Source_Register.docx).
 
 ## Skills demonstrated
 
@@ -192,3 +194,37 @@ Some source provenance and calendar verification remain outstanding; see the Sou
 - **Statistics:** correlation analysis, multiple regression, nonlinear specifications, fixed-effects models and robustness testing.
 - **Business intelligence:** Power BI, Power Query, interactive dashboards, geographical visualization and data storytelling.
 - **Documentation:** research design, methodology, source traceability, data dictionaries and reproduction instructions.
+
+## Licensing and Data Attribution
+
+### Original Project Contributions
+
+- Original SQL queries, Python scripts and statistical implementations are released under the [MIT License](LICENSE).
+- Original project documentation and Power BI report content are released under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+
+### Data Sources and Institutional Acknowledgements
+
+| Provider | Contribution |
+|---|---|
+| SAGyP | Agricultural production and yield estimates |
+| NASA POWER | Daily precipitation data |
+| Georef | Municipality centroid coordinates |
+| Instituto Geográfico Nacional (IGN) | Geographical boundaries |
+| Oficina de Riesgo Agropecuario (ORA) | Regional soybean phenological calendars and critical periods |
+| Ministerio de Agroindustria, INTA and SENASA | Productive regional classification |
+
+The geographical correspondence between ORA phenological zones and the productive regions identified in *Caracterización de la Producción Bovina* (2015) was manually validated by the project author.
+
+The resulting regional mapping represents a project-specific analytical classification.
+
+Third-party datasets and institutional materials remain subject to their respective licensing conditions.
+
+For detailed licensing information, source acknowledgements and data transformations, see:
+
+- [Data Licensing and Attribution](DATA_LICENSES.md)
+- [MIT License](LICENSE)
+- [Source Register](docs/Source_Register.docx)
+
+This project is an independent data analytics portfolio project and is not affiliated with or endorsed by the original data providers.
+
+Copyright © 2026 Federico Schneider.
