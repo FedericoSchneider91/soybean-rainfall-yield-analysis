@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      yield_anomaly_pct   R-squared:                       0.010
+Model:                            OLS   Adj. R-squared:                  0.009
+Method:                 Least Squares   F-statistic:                     9.609
+Date:                Wed, 25 Nov 2026   Prob (F-statistic):            0.00255
+Time:                        23:05:25   Log-Likelihood:                -3871.1
+No. Observations:                 877   AIC:                             7746.
+Df Residuals:                     875   BIC:                             7756.
+Df Model:                           1                                         
+Covariance Type:              cluster                                         
+============================================================================================
+                               coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------
+const                        1.7958      1.915      0.938      0.348      -1.958       5.549
+E_rainfall_concentration    10.8398      3.497      3.100      0.002       3.986      17.694
+==============================================================================
+Omnibus:                       84.521   Durbin-Watson:                   1.942
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              218.297
+Skew:                           0.516   Prob(JB):                     3.96e-48
+Kurtosis:                       5.216   Cond. No.                         6.69
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+
+Estimated change per 0.1 increase: 1.0840 percentage points

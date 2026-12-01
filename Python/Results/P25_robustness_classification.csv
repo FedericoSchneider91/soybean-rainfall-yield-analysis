@@ -1,0 +1,17 @@
+﻿outcome,period,variable,panel_same_direction,panel_significant_both,panel_absolute_change_pp,reference_coefficient,outlier_same_direction_count,outlier_max_change_pp,reference_p_value,outlier_significant_count,campaign_negative_models,campaign_significant_models,campaign_coefficient_range,campaign_same_direction_count,robustness_class,association_direction
+olympic_yield_anomaly_pct,Critical Period D,D_deficit_mm,True,False,0.23656693227350312,-2.0854758619023235,3,0.580966992718499,0.04806233753116582,0,10,4,1.8242551440969335,10,Sensitive,Negative
+olympic_yield_anomaly_pct,Critical Period D,D_longest_dry_spell,True,False,0.20573922866545302,-0.23731357517012483,1,0.7956736304125397,0.8855444210177076,0,7,0,2.431555537395022,7,Insufficient,Negative
+olympic_yield_anomaly_pct,Critical Period D,D_positive_anomaly_mm,True,True,0.020291673542912836,2.024480111806847,3,1.29730019124649,0.045239030415740886,0,0,4,1.361943264475773,10,Sensitive,Positive
+olympic_yield_anomaly_pct,Critical Period D,D_rainfall_concentration,True,False,0.027174268188946527,0.8764247461210263,3,0.9640004243755219,0.2130040925927333,3,2,2,2.630763063042561,8,Insufficient,Positive
+olympic_yield_anomaly_pct,Full cycle,C_deficit_mm,True,True,0.23302204534297433,-3.456375081952099,3,1.1590015923601902,1.0852955741946715e-06,3,10,10,1.719534492225904,10,Strong,Negative
+olympic_yield_anomaly_pct,Full cycle,C_longest_dry_spell,True,False,0.14814809647271332,-1.692614216255298,3,1.3884301560530403,0.16425241039143942,0,9,1,4.00717400340877,9,Insufficient,Negative
+olympic_yield_anomaly_pct,Full cycle,C_positive_anomaly_mm,True,True,0.012413753989197529,1.5054541818859979,3,1.0996407236357377,0.007019689526507093,2,0,8,1.557192197337627,10,Moderate,Positive
+olympic_yield_anomaly_pct,Full cycle,C_rainfall_concentration,True,True,0.10755071477757028,-15.755893141663183,3,14.709359100419581,0.0015121653816078569,0,10,10,9.043751432669742,10,Sensitive,Negative
+yield_anomaly_pct,Critical Period D,D_deficit_mm,True,True,0.24687058628613334,-2.520216099973606,3,0.9029858201313357,0.022740252902733214,0,10,6,2.0739635068165434,10,Sensitive,Negative
+yield_anomaly_pct,Critical Period D,D_longest_dry_spell,True,False,0.17993337005041543,0.6119874477551207,3,0.9988342031018277,0.6962102651933576,0,3,0,2.4087828319190834,7,Insufficient,Positive
+yield_anomaly_pct,Critical Period D,D_positive_anomaly_mm,True,False,0.0032962362401993683,1.890340764644664,3,1.354861957409791,0.06632623522118843,0,0,4,1.7478616645235825,10,Insufficient,Positive
+yield_anomaly_pct,Critical Period D,D_rainfall_concentration,True,False,0.03289492699881774,0.23635050530364166,3,0.6662430844514434,0.7269150868277844,0,4,0,2.4912628429799835,6,Insufficient,Positive
+yield_anomaly_pct,Full cycle,C_deficit_mm,True,True,0.23842356294579536,-3.172228842474647,3,1.0916265301327512,2.42509720980925e-06,3,10,10,1.8561660607243327,10,Strong,Negative
+yield_anomaly_pct,Full cycle,C_longest_dry_spell,True,False,0.19814095590619196,-1.510851588119341,3,1.378216588007543,0.16960451009003638,0,9,1,4.012935499590473,9,Insufficient,Negative
+yield_anomaly_pct,Full cycle,C_positive_anomaly_mm,True,True,0.02019121079895969,2.156506485680856,3,1.2700198378336438,8.121912637437666e-05,3,0,10,1.5728459347970942,10,Strong,Positive
+yield_anomaly_pct,Full cycle,C_rainfall_concentration,True,True,0.24158378573545392,-12.284161766506617,3,11.153305268088834,0.0023989251403062546,0,10,9,8.90333219006944,10,Sensitive,Negative

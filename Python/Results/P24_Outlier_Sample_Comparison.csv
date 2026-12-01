@@ -1,0 +1,5 @@
+﻿sample,observations,excluded_observations,municipalities,campaigns,regions,retained_pct
+Reference sample,877,0,95,10,5,100.0
+Yield outliers excluded,863,14,95,10,5,98.4036488027366
+Rainfall outliers excluded,806,71,95,10,5,91.9042189281642
+Combined exclusion,792,85,95,10,5,90.3078677309008

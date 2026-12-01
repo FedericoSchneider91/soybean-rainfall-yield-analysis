@@ -1,0 +1,31 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.log
+*.tmp
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# SQLite temporary sidecar files
+*-wal
+*-shm
+*-journal
+
+# Local archives and backups
+*.zip
+*.bak

@@ -1,0 +1,7 @@
+# Direct dependencies for the active project scripts.
+# Original environment versions were not recorded.
+matplotlib
+numpy
+pandas
+requests
+statsmodels

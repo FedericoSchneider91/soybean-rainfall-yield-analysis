@@ -1,0 +1,27 @@
+                                OLS Regression Results                               
+=====================================================================================
+Dep. Variable:     production_per_planted_ha   R-squared:                       0.023
+Model:                                   OLS   Adj. R-squared:                  0.022
+Method:                        Least Squares   F-statistic:                     26.81
+Date:                       Wed, 25 Nov 2026   Prob (F-statistic):           1.25e-06
+Time:                               23:05:22   Log-Likelihood:                -7176.9
+No. Observations:                        878   AIC:                         1.436e+04
+Df Residuals:                            876   BIC:                         1.437e+04
+Df Model:                                  1                                         
+Covariance Type:                     cluster                                         
+=========================================================================================
+                            coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+const                  3036.2420     75.062     40.450      0.000    2889.123    3183.361
+E_positive_anomaly_mm    -4.7816      0.923     -5.178      0.000      -6.591      -2.972
+==============================================================================
+Omnibus:                       10.916   Durbin-Watson:                   0.847
+Prob(Omnibus):                  0.004   Jarque-Bera (JB):                7.666
+Skew:                          -0.098   Prob(JB):                       0.0216
+Kurtosis:                       2.586   Cond. No.                         31.9
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+
+Estimated change per 50 increase: -239.0785 kg/ha

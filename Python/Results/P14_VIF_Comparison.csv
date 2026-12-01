@@ -1,0 +1,15 @@
+model,variable,vif
+P14A,growing_season_deficit_mm,1.2513263028454007
+P14A,growing_season_positive_anomaly_mm,1.2513263028454005
+P14B,growing_season_deficit_mm,1.251328898433696
+P14B,growing_season_positive_anomaly_mm,1.3726736100731063
+P14B,growing_season_longest_dry_spell,1.120846869608789
+P14C,growing_season_deficit_mm,1.2585391608612013
+P14C,growing_season_positive_anomaly_mm,1.3891353603079
+P14C,growing_season_longest_dry_spell,1.209527698889156
+P14C,growing_season_rainfall_concentration,1.1545898724527934
+P14D,growing_season_deficit_mm,1.6467446832139778
+P14D,growing_season_positive_anomaly_mm,1.7828759172438058
+P14D,growing_season_longest_dry_spell,1.2155812743592518
+P14D,growing_season_rainfall_concentration,1.330087097123593
+P14D,growing_season_rx5day_mm,2.119222017185789

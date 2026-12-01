@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      yield_anomaly_pct   R-squared:                       0.104
+Model:                            OLS   Adj. R-squared:                  0.100
+Method:                 Least Squares   F-statistic:                     83.15
+Date:                Wed, 25 Nov 2026   Prob (F-statistic):           1.80e-26
+Time:                        23:18:28   Log-Likelihood:                -3833.4
+No. Observations:                 878   AIC:                             7675.
+Df Residuals:                     874   BIC:                             7694.
+Df Model:                           3                                         
+Covariance Type:              cluster                                         
+=========================================================================================
+                            coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+const                    17.5041      1.562     11.206      0.000      14.443      20.566
+D_deficit_mm             -0.1506      0.017     -9.000      0.000      -0.183      -0.118
+D_positive_anomaly_mm    -0.0130      0.019     -0.688      0.492      -0.050       0.024
+D_longest_dry_spell      -0.5819      0.131     -4.427      0.000      -0.839      -0.324
+==============================================================================
+Omnibus:                      108.846   Durbin-Watson:                   1.815
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              259.200
+Skew:                           0.685   Prob(JB):                     5.19e-57
+Kurtosis:                       5.282   Cond. No.                         173.
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)

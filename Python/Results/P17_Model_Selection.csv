@@ -1,0 +1,4 @@
+outcome,highest_adjusted_r_squared,lowest_aic,lowest_bic
+yield_anomaly_pct,P17D,P17D,P17A
+harvested_area_ratio_pct,P17C,P17C,P17A
+production_per_planted_ha,P17D,P17D,P17D

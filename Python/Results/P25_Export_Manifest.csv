@@ -1,0 +1,14 @@
+﻿filename,rows,columns,verified
+P25_Results_Inventory.csv,68,4,True
+P25_Model_Structure.csv,19,5,True
+P25_Standardized_Model_Inventory.csv,174,48,True
+P25_Fixed_Effects_Model_Comparison.csv,16,57,True
+P25_Fixed_Effects_Selection_Summary.csv,4,8,True
+P25_Advanced_Model_Comparison.csv,40,53,True
+P25_Final_Model_Selection.csv,16,53,True
+P25_Hypothesis_Evidence_Inventory.csv,137,4,True
+P25_Hypothesis_Evidence_Summary.csv,6,4,True
+P25_Final_Hypothesis_Evaluation.csv,6,9,True
+P25_robustness_evidence.csv,16,14,True
+P25_robustness_classification.csv,16,17,True
+P25_robustness_class_summary.csv,4,2,True

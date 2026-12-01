@@ -1,0 +1,21 @@
+﻿outcome,period,model,indicator,terms_tested,F_statistic,p_value
+yield_anomaly_pct,Full cycle,P23I,All rainfall indicators,16,9.988544113753292,4.025766936318889e-14
+yield_anomaly_pct,Full cycle,P23I,C_deficit_mm,4,8.649018206390442,5.4734380166411e-06
+yield_anomaly_pct,Full cycle,P23I,C_positive_anomaly_mm,4,4.4511378002562605,0.0024436866908314485
+yield_anomaly_pct,Full cycle,P23I,C_longest_dry_spell,4,2.0013349910241045,0.10063991707736894
+yield_anomaly_pct,Full cycle,P23I,C_rainfall_concentration,4,9.481859351803408,1.7497752326829996e-06
+yield_anomaly_pct,Critical Period D,P23J,All rainfall indicators,16,3.636364864266416,3.9995255898052794e-05
+yield_anomaly_pct,Critical Period D,P23J,D_deficit_mm,4,6.468258980068051,0.00012138156021588613
+yield_anomaly_pct,Critical Period D,P23J,D_positive_anomaly_mm,4,2.6249308786381387,0.03946152621624355
+yield_anomaly_pct,Critical Period D,P23J,D_longest_dry_spell,4,4.885570787053096,0.0012680470520379065
+yield_anomaly_pct,Critical Period D,P23J,D_rainfall_concentration,4,2.583522573743048,0.04201734985116431
+olympic_yield_anomaly_pct,Full cycle,P23I,All rainfall indicators,16,10.293271123475545,1.7734457591926248e-14
+olympic_yield_anomaly_pct,Full cycle,P23I,C_deficit_mm,4,8.55919204540731,6.198649269274098e-06
+olympic_yield_anomaly_pct,Full cycle,P23I,C_positive_anomaly_mm,4,3.0346037562043118,0.02115848659716308
+olympic_yield_anomaly_pct,Full cycle,P23I,C_longest_dry_spell,4,2.4604301658986114,0.05061559106669736
+olympic_yield_anomaly_pct,Full cycle,P23I,C_rainfall_concentration,4,10.625605402006622,3.7974328333758883e-07
+olympic_yield_anomaly_pct,Critical Period D,P23J,All rainfall indicators,16,5.250471948410874,1.0155442307219738e-07
+olympic_yield_anomaly_pct,Critical Period D,P23J,D_deficit_mm,4,10.28795438018848,5.934431987310197e-07
+olympic_yield_anomaly_pct,Critical Period D,P23J,D_positive_anomaly_mm,4,2.940562367870394,0.024420261430087537
+olympic_yield_anomaly_pct,Critical Period D,P23J,D_longest_dry_spell,4,5.02006696604744,0.0010359262423381955
+olympic_yield_anomaly_pct,Critical Period D,P23J,D_rainfall_concentration,4,2.1879807879489093,0.07623110096803651

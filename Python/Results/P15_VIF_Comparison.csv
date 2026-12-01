@@ -1,0 +1,15 @@
+model,variable,vif
+P15A,D_deficit_mm,1.2503509346262833
+P15A,D_positive_anomaly_mm,1.2503509346262835
+P15B,D_deficit_mm,1.2986579336075421
+P15B,D_positive_anomaly_mm,1.2814041845900013
+P15B,D_longest_dry_spell,1.1140217368305998
+P15C,D_deficit_mm,1.4714226120228286
+P15C,D_positive_anomaly_mm,1.326109082685752
+P15C,D_longest_dry_spell,1.485543637866282
+P15C,D_rainfall_concentration,1.8780586697488029
+P15D,D_deficit_mm,3.0220038574299113
+P15D,D_positive_anomaly_mm,2.454936323997997
+P15D,D_longest_dry_spell,1.5424979879485385
+P15D,D_rainfall_concentration,2.2545951821961796
+P15D,D_rx5day_mm,3.873639543731366

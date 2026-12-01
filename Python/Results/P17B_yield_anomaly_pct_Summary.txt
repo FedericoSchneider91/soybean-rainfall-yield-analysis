@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      yield_anomaly_pct   R-squared:                       0.243
+Model:                            OLS   Adj. R-squared:                  0.237
+Method:                 Least Squares   F-statistic:                     69.95
+Date:                Wed, 25 Nov 2026   Prob (F-statistic):           1.12e-32
+Time:                        23:31:28   Log-Likelihood:                -3753.8
+No. Observations:                 877   AIC:                             7522.
+Df Residuals:                     870   BIC:                             7555.
+Df Model:                           6                                         
+Covariance Type:              cluster                                         
+=========================================================================================================
+                                            coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------------------------
+const                                    30.9314      3.505      8.824      0.000      23.973      37.890
+growing_season_deficit_mm                -0.1006      0.008    -12.177      0.000      -0.117      -0.084
+growing_season_positive_anomaly_mm        0.0050      0.009      0.562      0.576      -0.013       0.022
+growing_season_longest_dry_spell         -0.5668      0.151     -3.765      0.000      -0.866      -0.268
+growing_season_rainfall_concentration  -234.9736     68.573     -3.427      0.001    -371.109     -98.838
+D_deficit_mm                             -0.0012      0.020     -0.063      0.950      -0.041       0.038
+D_positive_anomaly_mm                     0.0031      0.019      0.167      0.868      -0.034       0.040
+==============================================================================
+Omnibus:                      128.020   Durbin-Watson:                   1.825
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              409.843
+Skew:                           0.701   Prob(JB):                     1.01e-89
+Kurtosis:                       6.041   Cond. No.                     9.89e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+[2] The condition number is large, 9.89e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

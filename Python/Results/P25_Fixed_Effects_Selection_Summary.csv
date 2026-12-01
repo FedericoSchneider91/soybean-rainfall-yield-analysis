@@ -1,0 +1,5 @@
+﻿outcome,period,observations,models_compared,best_adjusted_R2,best_AIC,best_BIC,inferential_reference
+olympic_yield_anomaly_pct,Critical Period D,877,4,P23C,P23C,P23C,P23D
+olympic_yield_anomaly_pct,Full cycle,877,4,P23D,P23C,P23C,P23D
+yield_anomaly_pct,Critical Period D,877,4,P23C,P23C,P23C,P23D
+yield_anomaly_pct,Full cycle,877,4,P23D,P23C,P23C,P23D

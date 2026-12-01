@@ -1,0 +1,4 @@
+outcome,highest_adjusted_r_squared,lowest_aic,lowest_bic
+harvested_area_ratio_pct,P16D,P16D,P16D
+production_per_planted_ha,P16D,P16D,P16D
+yield_anomaly_pct,P16D,P16D,P16A

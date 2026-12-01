@@ -1,0 +1,9 @@
+outcome,model,terms_tested,term_group,F_statistic,p_value
+yield_anomaly_pct,P21C,2,"C_deficit_mm_squared, C_positive_anomaly_mm_squared",1.7851489316854487,0.16838394798627682
+yield_anomaly_pct,P21D,2,"C_deficit_mm_squared, C_positive_anomaly_mm_squared",2.4493927035280505,0.0869405841599037
+yield_anomaly_pct,P21E,2,"C_longest_dry_spell_squared, C_rainfall_concentration_squared",1.0976045326799053,0.3341315451448131
+yield_anomaly_pct,P21E,4,"C_deficit_mm_squared, C_positive_anomaly_mm_squared, C_longest_dry_spell_squared, C_rainfall_concentration_squared",1.8003962789659056,0.12666885257005983
+olympic_yield_anomaly_pct,P21C,2,"C_deficit_mm_squared, C_positive_anomaly_mm_squared",0.2943891050064899,0.7450604841953832
+olympic_yield_anomaly_pct,P21D,2,"C_deficit_mm_squared, C_positive_anomaly_mm_squared",0.9417137945824173,0.39035562695880593
+olympic_yield_anomaly_pct,P21E,2,"C_longest_dry_spell_squared, C_rainfall_concentration_squared",0.9197486126486589,0.39900691822560475
+olympic_yield_anomaly_pct,P21E,4,"C_deficit_mm_squared, C_positive_anomaly_mm_squared, C_longest_dry_spell_squared, C_rainfall_concentration_squared",0.9388828946149701,0.4406442518950684

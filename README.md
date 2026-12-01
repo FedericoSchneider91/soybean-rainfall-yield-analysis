@@ -1,0 +1,142 @@
+# Rainfall Variability and First-Season Soybean Yield Performance
+
+**Buenos Aires Province, Argentina | 2010/11–2019/20**
+
+An end-to-end data analytics portfolio project investigating how rainfall quantity, distribution and timing are associated with first-season soybean yield performance.
+
+**Tools:** SQLite · SQL · Python · Power BI · Power Query · Excel
+
+## Project at a glance
+
+| Indicator | Scope |
+|---|---:|
+| Municipality–campaign observations | 878 |
+| Municipalities | 96 |
+| Agricultural regions | 5 |
+| Campaigns | 10 |
+| Historical rainfall benchmark | 28 seasons |
+
+## Research questions
+
+- How are rainfall deficits and above-average rainfall associated with soybean yield anomalies?
+- Does rainfall distribution provide explanatory information beyond rainfall quantity?
+- Do rainfall–yield associations differ across crop stages and agricultural regions?
+- How sensitive are the findings to alternative yield benchmarks, model specifications and influential observations?
+
+## Key findings
+
+| Finding | Evidence |
+|---|---|
+| Full-cycle rainfall deficit | Pearson r = −0.451; the fixed-effects model estimates a 6.34 percentage-point lower yield anomaly per additional 100 mm of deficit (95% CI: −8.85 to −3.84 pp). |
+| Rainfall distribution | A 0.05 increase in full-cycle rainfall concentration is associated with a 12.28 pp lower yield anomaly in the fixed-effects model; this result is sensitive to robustness checks. |
+| Rainfall timing | Estimated yield anomaly changes per additional 50 mm of deficit are −3.96 pp in N, −5.34 pp in D and −9.63 pp in E. These estimates do not establish statistically distinct stage effects. |
+| Regional heterogeneity | Joint tests support differences in rainfall–yield associations across regions. |
+| Distribution as mitigation | Exploratory comparisons are mixed; independent mitigation of rainfall deficit is not established. |
+
+The strongest and most robust finding is the negative association between full-cycle rainfall deficit and soybean yield performance. These are observational associations, not causal effects.
+
+## Automated climate data acquisition
+
+Developed a Python pipeline using the NASA POWER REST API and municipality centroid coordinates to retrieve daily corrected precipitation (PRECTOTCORR) for 135 municipalities across two download windows: 1981–2009 and 2010–2020. The pipeline validates date coverage and rainfall values, checks existing CSV files before downloading again, handles failed requests with retry logic, and records download outcomes and request URLs in logs. Validated data are exported to CSV for subsequent consolidation and SQLite integration.
+
+Key acquisition scripts:
+
+- [Historical rainfall download](Python/Scripts/01_02_download_all_municipalities.py)
+- [Study-period rainfall download](Python/Scripts/05_06_download_study_period_rainfall.py)
+
+The acquisition coverage of 135 municipalities is distinct from the final analytical sample of 96 municipalities.
+
+## Analytical workflow
+
+```mermaid
+flowchart TD
+    A[Source data: SAGyP, NASA POWER, ORA] --> B[Python: acquisition and validation]
+    B --> C[SQLite: integration, indicators and quality controls]
+    C --> D[Python: statistical analysis and robustness]
+    C --> E[Power BI: interactive reporting]
+    D --> E
+```
+
+## Data and methodology
+
+Agricultural production, harvested area and planted area come from [SAGyP Estimaciones Agrícolas](https://datosestimaciones.magyp.gob.ar/). Daily precipitation comes from [NASA POWER](https://power.larc.nasa.gov/) (PRECTOTCORR). Crop-stage calendars are based on ORA water-deficit and excess-risk reference periods, with a researcher-derived municipality-to-region mapping.
+
+1. **Data acquisition and cleaning:** integrate agricultural records, municipality coordinates, daily precipitation and regional calendars.
+2. **SQL transformation:** calculate rainfall benchmarks (1981/82–2008/09), signed anomalies, deficits, positive anomalies, longest dry spells, maximum five-day rainfall and rainfall concentration. Separate the full cycle into non-overlapping N, D and E periods.
+3. **Yield benchmarking:** calculate actual yield and compare it with the preceding five-campaign mean and Olympic mean (excluding the highest and lowest values).
+4. **Statistical analysis:** descriptive statistics, correlations, asymmetric and multiple regressions, nonlinear specifications, regional models and municipality/campaign fixed effects.
+5. **Validation:** key uniqueness, completeness, calendar consistency, alternative benchmarks, outlier and campaign-exclusion sensitivity.
+6. **Reporting:** communicate results and limitations through an interactive Power BI report and technical documentation.
+
+## Power BI report
+
+**Report:** [Rainfall and Soybean Yield — Power BI Desktop file](Power%20BI/Reports/Rainfall_and_Soybean_Yield_Buenos_Aires.pbix)
+
+The report contains six pages:
+
+1. Executive Summary
+2. Agricultural and Rainfall Trends
+3. Geographical and Regional Differences
+4. Rainfall Deficit and Yield
+5. Rainfall Distribution and Yield
+6. Statistical Evidence and Robustness
+
+Municipality, region and campaign filters support exploration. Saved regression estimates are not dynamically refitted by slicers.
+
+## Project structure
+
+```text
+soybean-rainfall-yield-analysis/
+├── Coordenadas/       Municipality coordinates and map boundaries
+├── Data/              Agricultural source data
+├── docs/              Research and technical documentation
+├── Power BI/
+│   ├── Assets/        Report assets
+│   ├── Data/          Analytical CSV exports
+│   └── Reports/       Final Power BI report
+├── Python/            Data preparation, statistical models and outputs
+├── SQL Queries/       SQLite transformations and quality controls
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
+
+### Documentation
+
+- [Final Project](docs/1.2_Final_Project.docx)
+- [Final Methodology and Findings](docs/3.0_Final_Methodology_and_Findings.docx)
+- [Source Register](docs/Source_Register.docx)
+- [Data Dictionary](docs/Data_Dictionary.xlsx)
+
+## Reproduction
+
+### Python and SQLite
+
+From the repository root, install the Python dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Prepare the required agricultural, coordinate, climate and calendar inputs as described in the technical documentation. Run the relevant Python acquisition and preparation scripts, execute the numbered SQLite transformations in dependency order, and run the final QC scripts. Then run the statistical analysis scripts and prepare the analytical CSV exports for Power BI.
+
+Some scripts may require local path configuration. A clean-environment end-to-end rerun has not yet been verified.
+
+### Power BI setup
+
+1. Download or clone the repository, keeping the `Power BI/Data/` folder and its eight source CSV files together.
+2. Open `Power BI/Reports/Rainfall_and_Soybean_Yield_Buenos_Aires.pbix` in Power BI Desktop.
+3. Select **Home → Transform data**.
+4. Select the `DataFolderPath` parameter in Power Query and replace its current value with the absolute path to your local `Power BI/Data` folder (without a trailing separator).
+5. Select **Close & Apply**, then **Refresh** in Power BI Desktop.
+6. Confirm that the refresh completes without errors and that the Executive Summary displays 878 observations, 96 municipalities, five regions and ten campaigns. Save the report locally.
+
+The report was tested in a separate local folder by changing the parameter, refreshing, temporarily removing the source folder to confirm missing-source detection, and restoring it to confirm refresh recovery. This validates local report portability, not a complete independent reproduction of the analytical pipeline.
+
+## Limitations
+
+Municipality-level aggregation, rounded agricultural yields, centroid-based precipitation, representative crop calendars, omitted temperature, evapotranspiration, soil moisture and management variables, and the short unbalanced panel constrain interpretation. Rainfall deficit is not equivalent to soil-water deficit. Some source provenance and calendar verification remain outstanding; see the Source Register.
+
+## Skills demonstrated
+
+REST API integration, automated data acquisition, download validation and logging, relational data modeling, SQL joins and window functions, data cleaning, feature engineering, exploratory data analysis, regression modeling, statistical validation, dashboard development, data storytelling and technical documentation.

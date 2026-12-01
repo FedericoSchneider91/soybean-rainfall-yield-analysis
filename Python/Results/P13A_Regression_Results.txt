@@ -1,0 +1,31 @@
+                               OLS Regression Results                               
+====================================================================================
+Dep. Variable:     harvested_area_ratio_pct   R-squared:                       0.037
+Model:                                  OLS   Adj. R-squared:                  0.033
+Method:                       Least Squares   F-statistic:                     6.567
+Date:                      Wed, 25 Nov 2026   Prob (F-statistic):             0.0123
+Time:                              23:08:09   Log-Likelihood:                -790.41
+No. Observations:                       252   AIC:                             1585.
+Df Residuals:                           250   BIC:                             1592.
+Df Model:                                 1                                         
+Covariance Type:                    cluster                                         
+=========================================================================================
+                            coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+const                    98.3672      0.487    201.860      0.000      97.412      99.322
+E_positive_anomaly_mm    -0.0270      0.011     -2.563      0.010      -0.048      -0.006
+==============================================================================
+Omnibus:                      254.695   Durbin-Watson:                   2.052
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             6567.242
+Skew:                          -4.189   Prob(JB):                         0.00
+Kurtosis:                      26.564   Cond. No.                         76.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+
+MODEL INTERPRETATION
+Additional 10 mm rainfall: -0.2703 percentage points
+Additional 25 mm rainfall: -0.6756 percentage points
+Additional 50 mm rainfall: -1.3513 percentage points
+Additional 100 mm rainfall: -2.7025 percentage points

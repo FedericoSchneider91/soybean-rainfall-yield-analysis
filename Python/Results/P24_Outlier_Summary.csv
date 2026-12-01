@@ -1,0 +1,11 @@
+﻿variable,outliers,outlier_share_pct
+yield_anomaly_pct,11,1.2542759407069555
+olympic_yield_anomaly_pct,14,1.596351197263398
+C_deficit_mm,17,1.9384264538198404
+C_positive_anomaly_mm,16,1.8244013683010263
+C_longest_dry_spell,4,0.45610034207525657
+C_rainfall_concentration,8,0.9122006841505131
+D_deficit_mm,0,0.0
+D_positive_anomaly_mm,24,2.7366020524515395
+D_longest_dry_spell,1,0.11402508551881414
+D_rainfall_concentration,3,0.34207525655644244

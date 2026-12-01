@@ -1,0 +1,35 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      yield_anomaly_pct   R-squared:                       0.208
+Model:                            OLS   Adj. R-squared:                  0.206
+Method:                 Least Squares   F-statistic:                     179.5
+Date:                Wed, 25 Nov 2026   Prob (F-statistic):           5.36e-33
+Time:                        22:49:03   Log-Likelihood:                -3779.0
+No. Observations:                 878   AIC:                             7564.
+Df Residuals:                     875   BIC:                             7578.
+Df Model:                           2                                         
+Covariance Type:              cluster                                         
+======================================================================================================
+                                         coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------
+const                                 12.3075      0.999     12.319      0.000      10.349      14.266
+growing_season_deficit_mm             -0.1046      0.007    -14.811      0.000      -0.118      -0.091
+growing_season_positive_anomaly_mm     0.0250      0.008      3.109      0.002       0.009       0.041
+==============================================================================
+Omnibus:                      120.114   Durbin-Watson:                   1.860
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              360.642
+Skew:                           0.676   Prob(JB):                     4.87e-79
+Kurtosis:                       5.834   Cond. No.                         161.
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+
+FORMAL ASYMMETRY TEST
+                             Test for Constraints                             
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+c0            -0.0796      0.013     -6.115      0.000      -0.105      -0.054
+==============================================================================
+Asymmetry p-value: 9.63824e-10

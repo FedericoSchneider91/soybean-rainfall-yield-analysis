@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      yield_anomaly_pct   R-squared:                       0.227
+Model:                            OLS   Adj. R-squared:                  0.226
+Method:                 Least Squares   F-statistic:                     146.3
+Date:                Wed, 25 Nov 2026   Prob (F-statistic):           1.06e-29
+Time:                        22:40:46   Log-Likelihood:                -2144.9
+No. Observations:                 499   AIC:                             4294.
+Df Residuals:                     497   BIC:                             4302.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+=============================================================================================
+                                coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------------
+const                        14.4471      1.271     11.366      0.000      11.950      16.945
+growing_season_deficit_mm    -0.1173      0.010    -12.096      0.000      -0.136      -0.098
+==============================================================================
+Omnibus:                       81.969   Durbin-Watson:                   1.884
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              266.708
+Skew:                           0.744   Prob(JB):                     1.22e-58
+Kurtosis:                       6.258   Cond. No.                         209.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

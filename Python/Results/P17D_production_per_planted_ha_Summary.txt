@@ -1,0 +1,38 @@
+                                OLS Regression Results                               
+=====================================================================================
+Dep. Variable:     production_per_planted_ha   R-squared:                       0.305
+Model:                                   OLS   Adj. R-squared:                  0.295
+Method:                        Least Squares   F-statistic:                     56.70
+Date:                       Wed, 25 Nov 2026   Prob (F-statistic):           7.03e-38
+Time:                               23:31:30   Log-Likelihood:                -7019.5
+No. Observations:                        877   AIC:                         1.407e+04
+Df Residuals:                            864   BIC:                         1.413e+04
+Df Model:                                 12                                         
+Covariance Type:                     cluster                                         
+=========================================================================================================
+                                            coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------------------------
+const                                  2966.5782    220.605     13.447      0.000    2528.622    3404.534
+growing_season_deficit_mm                 0.7968      0.373      2.138      0.035       0.057       1.537
+growing_season_positive_anomaly_mm        3.5354      0.512      6.900      0.000       2.518       4.553
+growing_season_longest_dry_spell         -2.0151      7.102     -0.284      0.777     -16.114      12.084
+growing_season_rainfall_concentration -2.199e+04   2246.667     -9.788      0.000   -2.64e+04   -1.75e+04
+D_deficit_mm                             -6.4157      1.185     -5.415      0.000      -8.768      -4.064
+D_positive_anomaly_mm                     0.7868      0.729      1.079      0.283      -0.660       2.234
+D_longest_dry_spell                      14.5800      8.152      1.789      0.077      -1.603      30.763
+D_rainfall_concentration               4492.9842    533.364      8.424      0.000    3434.122    5551.846
+E_deficit_mm                             14.0417      2.803      5.010      0.000       8.477      19.606
+E_positive_anomaly_mm                    -4.6345      1.063     -4.360      0.000      -6.745      -2.524
+E_longest_dry_spell                     -47.5921     16.462     -2.891      0.005     -80.273     -14.911
+E_rainfall_concentration                481.3613    169.954      2.832      0.006     143.960     818.762
+==============================================================================
+Omnibus:                        4.214   Durbin-Watson:                   1.082
+Prob(Omnibus):                  0.122   Jarque-Bera (JB):                3.427
+Skew:                           0.043   Prob(JB):                        0.180
+Kurtosis:                       2.706   Cond. No.                     1.13e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+[2] The condition number is large, 1.13e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.

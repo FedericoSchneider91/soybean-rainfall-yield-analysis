@@ -1,0 +1,30 @@
+                               OLS Regression Results                               
+====================================================================================
+Dep. Variable:     harvested_area_ratio_pct   R-squared:                       0.068
+Model:                                  OLS   Adj. R-squared:                  0.063
+Method:                       Least Squares   F-statistic:                     6.239
+Date:                      Wed, 25 Nov 2026   Prob (F-statistic):           0.000168
+Time:                              23:31:29   Log-Likelihood:                -2714.0
+No. Observations:                       877   AIC:                             5438.
+Df Residuals:                           872   BIC:                             5462.
+Df Model:                                 4                                         
+Covariance Type:                    cluster                                         
+=========================================================================================================
+                                            coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------------------------
+const                                   102.9276      1.663     61.877      0.000      99.625     106.230
+growing_season_deficit_mm                 0.0018      0.002      0.788      0.433      -0.003       0.006
+growing_season_positive_anomaly_mm       -0.0021      0.003     -0.637      0.526      -0.009       0.005
+growing_season_longest_dry_spell         -0.0136      0.062     -0.218      0.828      -0.137       0.110
+growing_season_rainfall_concentration  -125.7047     30.363     -4.140      0.000    -185.983     -65.426
+==============================================================================
+Omnibus:                      666.561   Durbin-Watson:                   1.706
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            11246.876
+Skew:                          -3.387   Prob(JB):                         0.00
+Kurtosis:                      19.183   Cond. No.                     9.16e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+[2] The condition number is large, 9.16e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

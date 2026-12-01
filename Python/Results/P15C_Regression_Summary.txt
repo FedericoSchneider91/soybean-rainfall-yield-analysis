@@ -1,0 +1,30 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      yield_anomaly_pct   R-squared:                       0.106
+Model:                            OLS   Adj. R-squared:                  0.102
+Method:                 Least Squares   F-statistic:                     66.92
+Date:                Wed, 25 Nov 2026   Prob (F-statistic):           8.33e-27
+Time:                        23:18:28   Log-Likelihood:                -3832.1
+No. Observations:                 878   AIC:                             7674.
+Df Residuals:                     873   BIC:                             7698.
+Df Model:                           4                                         
+Covariance Type:              cluster                                         
+============================================================================================
+                               coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------
+const                       18.8492      1.726     10.923      0.000      15.467      22.232
+D_deficit_mm                -0.1394      0.016     -8.791      0.000      -0.171      -0.108
+D_positive_anomaly_mm       -0.0175      0.020     -0.889      0.374      -0.056       0.021
+D_longest_dry_spell         -0.4173      0.165     -2.527      0.011      -0.741      -0.094
+D_rainfall_concentration   -19.6424      9.629     -2.040      0.041     -38.515      -0.770
+==============================================================================
+Omnibus:                      104.693   Durbin-Watson:                   1.828
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              249.776
+Skew:                           0.661   Prob(JB):                     5.78e-55
+Kurtosis:                       5.254   Cond. No.                     1.07e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+[2] The condition number is large, 1.07e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

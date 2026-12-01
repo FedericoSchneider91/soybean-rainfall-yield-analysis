@@ -1,0 +1,27 @@
+                               OLS Regression Results                               
+====================================================================================
+Dep. Variable:     harvested_area_ratio_pct   R-squared:                       0.004
+Model:                                  OLS   Adj. R-squared:                  0.003
+Method:                       Least Squares   F-statistic:                     2.227
+Date:                      Wed, 25 Nov 2026   Prob (F-statistic):              0.139
+Time:                              23:05:21   Log-Likelihood:                -2745.9
+No. Observations:                       878   AIC:                             5496.
+Df Residuals:                           876   BIC:                             5505.
+Df Model:                                 1                                         
+Covariance Type:                    cluster                                         
+=========================================================================================
+                            coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+const                    97.1794      0.312    311.697      0.000      96.568      97.790
+E_positive_anomaly_mm    -0.0123      0.008     -1.492      0.136      -0.028       0.004
+==============================================================================
+Omnibus:                      697.752   Durbin-Watson:                   1.595
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            12218.314
+Skew:                          -3.609   Prob(JB):                         0.00
+Kurtosis:                      19.790   Cond. No.                         31.9
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+
+Estimated change per 50 increase: -0.6146 percentage points

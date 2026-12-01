@@ -1,0 +1,31 @@
+                                OLS Regression Results                               
+=====================================================================================
+Dep. Variable:     production_per_planted_ha   R-squared:                       0.056
+Model:                                   OLS   Adj. R-squared:                  0.052
+Method:                        Least Squares   F-statistic:                     19.29
+Date:                       Wed, 25 Nov 2026   Prob (F-statistic):           3.49e-05
+Time:                               23:08:09   Log-Likelihood:                -2059.2
+No. Observations:                        252   AIC:                             4122.
+Df Residuals:                            250   BIC:                             4129.
+Df Model:                                  1                                         
+Covariance Type:                     cluster                                         
+=========================================================================================
+                            coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+const                  3066.6889     96.050     31.928      0.000    2878.435    3254.943
+E_positive_anomaly_mm    -5.1592      1.175     -4.392      0.000      -7.461      -2.857
+==============================================================================
+Omnibus:                        4.237   Durbin-Watson:                   1.300
+Prob(Omnibus):                  0.120   Jarque-Bera (JB):                3.107
+Skew:                          -0.128   Prob(JB):                        0.211
+Kurtosis:                       2.520   Cond. No.                         76.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+
+MODEL INTERPRETATION
+Additional 10 mm rainfall: -51.5925 kg/ha
+Additional 25 mm rainfall: -128.9812 kg/ha
+Additional 50 mm rainfall: -257.9625 kg/ha
+Additional 100 mm rainfall: -515.9249 kg/ha
