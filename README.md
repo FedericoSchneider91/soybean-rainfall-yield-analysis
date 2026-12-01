@@ -125,7 +125,7 @@ The images above are static previews. To explore the interactive report, downloa
 
 ```text
 soybean-rainfall-yield-analysis/
-├── Coordenadas.zip     Municipality coordinates and map boundaries
+├── Coordenadas/     Municipality coordinates and map boundaries
 ├── Data/               Agricultural source data
 ├── docs/               Research and technical documentation
 ├── Power BI/
